@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+# added
+.env
+.env.*
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+vector_db/
+rag_experiments.db
+*.db
+edit.txt
